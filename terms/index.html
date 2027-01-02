@@ -42,7 +42,7 @@
 <body>
 <main>
   <h1>User Agreement and Terms of Use</h1>
-  <p><strong>Last Updated:</strong> December 30, 2026</p>
+  <p><strong>Last Updated:</strong> January 2, 2027</p>
   <p><strong>Company:</strong> Blackthorne Groupe LLC</p>
   <nav aria-label="On this page">
     <a href="#literal-translate">Literal Translate product line</a>
@@ -146,6 +146,59 @@
     or company model training. Use only recordings, voices, documents, glossaries
     and other resources you are authorized to use. Respect the rights of speakers
     and other participants.
+  </p>
+  <h3 id="travel-licenses">4.5 Literal Translate Travel on Apple devices · third-party licenses</h3>
+  <p>
+    Travel includes and can download software, dictionaries, speech models and voice
+    resources from other creators. Their respective licenses govern those materials.
+    Nothing in these terms, including section 3, limits rights granted to you under an
+    applicable third-party license. Credits identify the creators and do not imply endorsement.
+    In builds with the Licenses link, open <strong>About → Licenses</strong> to read and
+    share the notices offline. Availability varies by version, platform and installed resources.
+  </p>
+  <p>
+    <strong>Voice ID.</strong> Travel uses the legacy pyannote segmentation 3.0 model
+    (MIT, copyright © 2023 CNRS) and WeSpeaker’s VoxCeleb ResNet34-LM model packaged
+    by pyannote (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
+    Fluid Inference converted both to Core ML with fixed input shapes.
+    For WeSpeaker v2 it also integrated feature extraction and converted the weights to an 8-bit palette.
+    See the <a href="./travel/VoiceID-LICENSE.txt">Voice ID notices and MIT license</a>
+    and <a href="https://huggingface.co/FluidInference/speaker-diarization-coreml/blob/main/NOTICE.md">model provenance</a>.
+    Read <a href="../privacy/#travel-voice-id">how Travel handles speaker profiles</a> before using Voice ID.
+  </p>
+  <p>
+    <strong>Natural voice.</strong> Supertone’s Supertonic 3 model and its derivatives are
+    subject to the <a href="./travel/Supertonic3-OpenRAIL-M-LICENSE.txt">OpenRAIL-M license</a>.
+    By using or distributing that model or its derivatives, you agree to comply with
+    paragraph 5 and all use restrictions in Attachment A, which are incorporated into
+    these terms for those materials. Do not use the model if you cannot accept these
+    conditions. Any redistribution must also comply with paragraph 4.
+    Fluid Inference converted the model to Core ML. Blackthorne Groupe LLC modified the
+    opening estimator’s program and weight data for shorter inputs and precomputed
+    lookups. These restrictions apply to the covered model and its derivatives.
+  </p>
+  <p>
+    <strong>Translation.</strong> Google Translate powers some translations through
+    on-device Google ML Kit on iPhone and iPad. See
+    <a href="https://cloud.google.com/translate">Google Cloud Translation</a> and
+    <a href="./travel/TranslationLicenses.txt">the Google translation disclaimer and dependency notices</a>,
+    including SSZipArchive, minizip, GoogleToolboxForMac, GoogleDataTransport,
+    GoogleUtilities, GTMSessionFetcher, nanopb and Promises.
+  </p>
+  <p>
+    <strong>Dictionaries and reference data.</strong> Adaptations of
+    <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict">CC-CEDICT</a> and
+    <a href="https://en.wiktionary.org/wiki/Wiktionary:Copyrights">Wiktionary</a>
+    retain their source, change notices and applicable licenses, including
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+    Use the sharing control in the relevant idiom explanation to get the adapted dictionary.
+    Its terms apply to that material. Other works and user glossaries retain their own terms.
+    Travel adapts the <a href="https://publicsuffix.org/list/">Public Suffix List</a>
+    into lookup sets for recognizing websites. The covered metadata source is available
+    under <a href="https://www.mozilla.org/en-US/MPL/2.0/">MPL 2.0</a> from
+    About → Licenses → Website metadata source in versions with that menu.
+    For an earlier version, request the corresponding material from
+    <a href="#contact">Blackthorne Groupe LLC</a> and include the app version and platform.
   </p>
   <h2>5. Speech recognition and audio capture</h2>
   <p>
